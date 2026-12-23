@@ -1,6 +1,9 @@
-;;; org-plan-task-org.el --- Org sources and atomic plan updates -*- lexical-binding: t; -*-
+;;; org-plan-task-org.el --- Org sources and atomic plan updates -*- lexical-bi61;1;21;22;28cnding: t; -*-
 
 ;; Copyright (C) 2026 John Anthony Labarga
+;; Author: John Anthony Labarga <anthony@anthonylabarga.us>
+;; Assisted-by: Codex:GPT-6.1 Sol
+;; Maintainer: John Anthony Labarga <anthony@anthonylabarga.us>
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
 ;;; Commentary:

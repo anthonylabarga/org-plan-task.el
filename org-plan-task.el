@@ -2,6 +2,7 @@
 
 ;; Copyright (C) 2026 John Anthony Labarga
 ;; Author: John Anthony Labarga <anthony@anthonylabarga.us>
+;; Assisted-by: Codex:GPT-6.1 Sol
 ;; Maintainer: John Anthony Labarga <anthony@anthonylabarga.us>
 ;; Version: 0.1.0
 ;; Package-Requires: ((emacs "29.1") (org "9.6"))

@@ -1,6 +1,9 @@
 ;;; org-plan-task-workflow.el --- Interactive allocation workflow -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2026 John Anthony Labarga
+;; Author: John Anthony Labarga <anthony@anthonylabarga.us>
+;; Assisted-by: Codex:GPT-6 Sol
+;; Maintainer: John Anthony Labarga <anthony@anthonylabarga.us>
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
 ;;; Commentary:
